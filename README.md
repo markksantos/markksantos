@@ -69,6 +69,7 @@ Datasets behind the [Mark Studios research pages](https://www.markstudios.com/re
 - 🎸  **[plectrum](https://github.com/markksantos/plectrum)** — Browser MIDI editor for plucked strings — thirteen instruments across nine cultures, every note synthesized as a physical string model
 - 📸  **[Polaroid](https://github.com/markksantos/Polaroid)** — Mac-native screenshot-to-Polaroid converter with develop animation and handwritten captions
 - 📝  **[proofframe](https://github.com/markksantos/proofframe)** — OCR-powered spell checker for burned-in video/image text
+- 🎛️  **[PulseEQ](https://github.com/markksantos/PulseEQ)** — Native macOS menu bar equalizer, per-app mixer, spatial audio processor, and AU host with a zero-latency Elgato Wave Link 3 Audio Unit bridge
 - 🛡️  **[Sentry](https://github.com/markksantos/Sentry)** — Monitors every outbound network connection from every app
 - 🤫  **[Shhh](https://github.com/markksantos/Shhh)** — One-click universal microphone mute from your menu bar
 - 💬  **[SocializeAI](https://github.com/markksantos/SocializeAI)** — Local-first macOS messaging assistant for iMessage threads, relationship-aware AI replies, and guarded autopilot
