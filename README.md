@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Mark Santos
 
-**Full-Stack Developer · Entrepreneur · Creator**
+**AI Native · Entrepreneur · Creator**
 
 Founder of [Mark Studios](https://www.markstudios.com): video editing, websites, apps and AI for businesses.
 Building tools and services that solve real problems.
